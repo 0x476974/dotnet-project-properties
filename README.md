@@ -15,7 +15,7 @@ Before getting started, let's look at the common [versioning](https://github.com
 
 	<PropertyGroup>
 		<PqEdition>1</PqEdition>
-		<PqIssue>1</PqIssue>
+		<PqModification>1</PqModification>
 		<PqProjectUrl>https://pxoqxo.github.io/</PqProjectUrl>
 		<PqRepositoryUrl>https://github.com/pxoqxo</PqRepositoryUrl>
 	</PropertyGroup>
@@ -24,11 +24,11 @@ Before getting started, let's look at the common [versioning](https://github.com
 		<TargetFramework>net8.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
-		<Version>$(PqEdition).$(PqIssue).0.0</Version>
-		<PackageVersion>$(PqEdition).$(PqIssue).0.0</PackageVersion>
-		<FileVersion>$(PqEdition).$(PqIssue).0.0</FileVersion>
-		<AssemblyVersion>$(PqEdition).$(PqIssue).0.0</AssemblyVersion>
-		<InformationalVersion>$(PqEdition).$(PqIssue).0.0</InformationalVersion>
+		<Version>$(PqEdition).$(PqModification).0.0</Version>
+		<PackageVersion>$(PqEdition).$(PqModification).0.0</PackageVersion>
+		<FileVersion>$(PqEdition).$(PqModification).0.0</FileVersion>
+		<AssemblyVersion>$(PqEdition).$(PqModification).0.0</AssemblyVersion>
+		<InformationalVersion>$(PqEdition).$(PqModification).0.0</InformationalVersion>
 		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
 		<Authors>pxoqxo</Authors>
 		<Company>pxoqxo</Company>
@@ -101,7 +101,7 @@ OR
 
 	<PropertyGroup>
 		<PqEdition>1</PqEdition>
-		<PqIssue>1</PqIssue>
+		<PqModification>1</PqModification>
 		<PqNamespace>_2faConsole</PqNamespace>
 		<PqMassBuild>false</PqMassBuild>
 	</PropertyGroup>
@@ -112,11 +112,11 @@ OR
 		<RootNamespace>Pxoqxo.X.$(PqNamespace)</RootNamespace>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
-		<Version>$(PqEdition).$(PqIssue).0.0</Version>
-		<PackageVersion>$(PqEdition).$(PqIssue).0.0</PackageVersion>
-		<FileVersion>$(PqEdition).$(PqIssue).0.0</FileVersion>
-		<AssemblyVersion>$(PqEdition).$(PqIssue).0.0</AssemblyVersion>
-		<InformationalVersion>$(PqEdition).$(PqIssue).0.0</InformationalVersion>
+		<Version>$(PqEdition).$(PqModification).0.0</Version>
+		<PackageVersion>$(PqEdition).$(PqModification).0.0</PackageVersion>
+		<FileVersion>$(PqEdition).$(PqModification).0.0</FileVersion>
+		<AssemblyVersion>$(PqEdition).$(PqModification).0.0</AssemblyVersion>
+		<InformationalVersion>$(PqEdition).$(PqModification).0.0</InformationalVersion>
 		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
 		<ApplicationIcon>Assets\Images\favicon.ico</ApplicationIcon>
 	</PropertyGroup>
@@ -158,7 +158,7 @@ OR
 
 	<PropertyGroup>
 		<PqEdition>1</PqEdition>
-		<PqIssue>1</PqIssue>
+		<PqModification>1</PqModification>
 		<PqNamespace>GuidOrUuidGenerator</PqNamespace>
 		<PqMassBuild>false</PqMassBuild>
 	</PropertyGroup>
@@ -170,11 +170,11 @@ OR
 		<RootNamespace>Pxoqxo.X.$(PqNamespace)</RootNamespace>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
-		<Version>$(PqEdition).$(PqIssue).0.0</Version>
-		<PackageVersion>$(PqEdition).$(PqIssue).0.0</PackageVersion>
-		<FileVersion>$(PqEdition).$(PqIssue).0.0</FileVersion>
-		<AssemblyVersion>$(PqEdition).$(PqIssue).0.0</AssemblyVersion>
-		<InformationalVersion>$(PqEdition).$(PqIssue).0.0</InformationalVersion>
+		<Version>$(PqEdition).$(PqModification).0.0</Version>
+		<PackageVersion>$(PqEdition).$(PqModification).0.0</PackageVersion>
+		<FileVersion>$(PqEdition).$(PqModification).0.0</FileVersion>
+		<AssemblyVersion>$(PqEdition).$(PqModification).0.0</AssemblyVersion>
+		<InformationalVersion>$(PqEdition).$(PqModification).0.0</InformationalVersion>
 		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
 		<ApplicationIcon>Assets\Images\favicon.ico</ApplicationIcon>
 	</PropertyGroup>
@@ -214,7 +214,7 @@ These test projects are currently used to test class libraries.
 
 	<PropertyGroup>
 		<PqEdition>1</PqEdition>
-		<PqIssue>1</PqIssue>
+		<PqModification>1</PqModification>
 	</PropertyGroup>
 
 	<PropertyGroup>
@@ -222,11 +222,11 @@ These test projects are currently used to test class libraries.
 		<TargetFramework>net8.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
-		<Version>$(PqEdition).$(PqIssue).0.0</Version>
-		<PackageVersion>$(PqEdition).$(PqIssue).0.0</PackageVersion>
-		<FileVersion>$(PqEdition).$(PqIssue).0.0</FileVersion>
-		<AssemblyVersion>$(PqEdition).$(PqIssue).0.0</AssemblyVersion>
-		<InformationalVersion>$(PqEdition).$(PqIssue).0.0</InformationalVersion>
+		<Version>$(PqEdition).$(PqModification).0.0</Version>
+		<PackageVersion>$(PqEdition).$(PqModification).0.0</PackageVersion>
+		<FileVersion>$(PqEdition).$(PqModification).0.0</FileVersion>
+		<AssemblyVersion>$(PqEdition).$(PqModification).0.0</AssemblyVersion>
+		<InformationalVersion>$(PqEdition).$(PqModification).0.0</InformationalVersion>
 		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
 	</PropertyGroup>
 
