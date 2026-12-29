@@ -239,6 +239,10 @@ These test projects are currently used to test class libraries.
 	</PropertyGroup>
 	
 	<ItemGroup>
+		<ProjectReference Include="..\Pxoqxo.UnitTest\Pxoqxo.UnitTest.csproj" />
+	</ItemGroup>
+	
+	<ItemGroup>
 		<PackageReference Include="Pxoqxo.UnitTest" Version="1.0.0" />
 	</ItemGroup>
 
